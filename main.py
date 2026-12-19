@@ -79,7 +79,7 @@ TRADE_SECRET = "PASTE_TRADE_SECRET_HERE"
 
 # --- TELEGRAM: paste your bot token and chat id below ---
 TELEGRAM_BOT_TOKEN = "9079796256:AAHHcx10K5CZrx3j4pcXoDuFYul6y-c1fLk"
-TELEGRAM_CHAT_ID = "PASTE_CHAT_ID_HERE"
+TELEGRAM_CHAT_ID = "7634818949"
 # --------------------------------------------------------
 
 STATE_FILE = os.environ.get("STATE_FILE", "state.json")
