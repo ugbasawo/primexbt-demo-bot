@@ -78,7 +78,7 @@ TRADE_SECRET = "PASTE_TRADE_SECRET_HERE"
 # ----------------------------------------------------
 
 # --- TELEGRAM: paste your bot token and chat id below ---
-TELEGRAM_BOT_TOKEN = "PASTE_BOT_TOKEN_HERE"
+TELEGRAM_BOT_TOKEN = "9079796256:AAHHcx10K5CZrx3j4pcXoDuFYul6y-c1fLk"
 TELEGRAM_CHAT_ID = "PASTE_CHAT_ID_HERE"
 # --------------------------------------------------------
 
