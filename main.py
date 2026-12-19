@@ -45,7 +45,7 @@ TRADE_SECRET = os.getenv("TRADE_SECRET", "")
 # ==========================================
 
 TELEGRAM_BOT_TOKEN = os.getenv("9079796256:AAHHcx10K5CZrx3j4pcXoDuFYul6y-c1fLk", "")
-TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "")
+TELEGRAM_CHAT_ID = os.getenv("7634818949", "")
 
 
 # ==========================================
