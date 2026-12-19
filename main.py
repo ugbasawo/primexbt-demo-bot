@@ -72,7 +72,7 @@ CONFIRM_BALANCE = _env_bool("CONFIRM_BALANCE")
 
 # --- HARDCODED KEYS: paste your NEW keypair below ---
 READ_KEY_ID = "PASTE_READ_KEY_ID_HERE"
-READ_SECRET = "PASTE_READ_SECRET_HERE"
+READ_SECRET = "MC4CAQAwBQYDK2VwBCIEIOe50WFemgnKJ6tiW9Yc8HRRbXFHkmKStnD0uCLrbjY/"
 TRADE_KEY_ID = "PASTE_TRADE_KEY_ID_HERE"
 TRADE_SECRET = "PASTE_TRADE_SECRET_HERE"
 # ----------------------------------------------------
@@ -86,10 +86,10 @@ STATE_FILE = os.environ.get("STATE_FILE", "state.json")
 
 BASES = ["BTC", "ETH", "SOL", "XRP"]   # resolved to e.g. BTC/USDT via settings
 RR = 3.0
-RISK_PCT = 0.05            # 5% of balance/trade = $0.50 on the $10 start
+RISK_PCT = 0.5           # 5% of balance/trade = $0.50 on the $10 start
 MAX_OPEN = 2
-DAILY_LIMIT = -0.10        # halt the day at -10%
-MAX_DAILY_LOSSES = 2       # ... or after 2 losing trades, whichever first
+DAILY_LIMIT = -0.8       # halt the day at -10%
+MAX_DAILY_LOSSES = 4      # ... or after 2 losing trades, whichever first
 TARGET_EQUITY = 100.0      # challenge target: stop opening trades here
 MAX_LEVERAGE = 3
 POLL_SECONDS = 60
