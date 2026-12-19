@@ -33,8 +33,8 @@ CONFIRM_BALANCE = _env_bool("CONFIRM_BALANCE")
 # PRIMEXBT API CREDENTIALS
 # ==========================================
 
-READ_KEY_ID = os.getenv("READ_KEY_ID", "")
-READ_SECRET = os.getenv("READ_SECRET", "")
+READ_KEY_ID = os.getenv("pxk_tNvMGVfGD64SeTaNnPzezC", "")
+READ_SECRET = os.getenv("MC4CAQAwBQYDK2VwBCIEIOe50WFemgnKJ6tiW9Yc8HRRbXFHkmKStnD0uCLrbjY/", "")
 
 TRADE_KEY_ID = os.getenv("TRADE_KEY_ID", "")
 TRADE_SECRET = os.getenv("TRADE_SECRET", "")
@@ -44,7 +44,7 @@ TRADE_SECRET = os.getenv("TRADE_SECRET", "")
 # TELEGRAM CREDENTIALS
 # ==========================================
 
-TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "")
+TELEGRAM_BOT_TOKEN = os.getenv("9079796256:AAHHcx10K5CZrx3j4pcXoDuFYul6y-c1fLk", "")
 TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "")
 
 
