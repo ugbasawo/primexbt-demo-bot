@@ -170,9 +170,16 @@ class PrimeXBT:
         self._keys = {}
         for name, kid, secret in (("read", READ_KEY_ID, READ_SECRET),
                                   ("trade", TRADE_KEY_ID, TRADE_SECRET)):
+            kid = (kid or "").strip().strip('"').strip("'")
+            secret = (secret or "").strip().strip('"').strip("'")
+            secret = "".join(secret.split())
             if kid and secret:
+                print(f"Loading {name} key: id starts {kid[:4]!r} "
+                      f"len {len(kid)}; secret starts {secret[:4]!r} "
+                      f"len {len(secret)}", flush=True)
                 self._keys[name] = (kid, load_der_private_key(
                     base64.b64decode(secret), password=None))
+                print(f"{name} key loaded OK", flush=True)
 
     def has(self, name):
         return name in self._keys
